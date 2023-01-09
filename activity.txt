@@ -3,3 +3,4 @@ Activity on 2023-01-06T00:00:00 - Add logging
 Activity on 2023-01-06T00:00:00 - Update dependencies
 Activity on 2023-01-06T00:00:00 - Fix typo
 Activity on 2023-01-09T00:00:00 - Update README.md
+Activity on 2023-01-09T00:00:00 - Clean up code
