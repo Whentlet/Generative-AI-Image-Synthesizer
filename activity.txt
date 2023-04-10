@@ -51,3 +51,4 @@ Activity on 2023-04-04T00:00:00 - Add new feature
 Activity on 2023-04-04T00:00:00 - Improve documentation
 Activity on 2023-04-04T00:00:00 - Fix API endpoint
 Activity on 2023-04-10T00:00:00 - Add model training script
+Activity on 2023-04-10T00:00:00 - Update README.md
