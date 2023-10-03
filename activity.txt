@@ -114,3 +114,4 @@ Activity on 2023-09-27T00:00:00 - Improve error handling
 Activity on 2023-10-02T00:00:00 - Fix typo
 Activity on 2023-10-02T00:00:00 - Fix typo
 Activity on 2023-10-03T00:00:00 - Fix API endpoint
+Activity on 2023-10-03T00:00:00 - Add logging
