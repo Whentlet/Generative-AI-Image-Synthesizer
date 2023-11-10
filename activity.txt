@@ -129,3 +129,4 @@ Activity on 2023-11-03T00:00:00 - Update dependencies
 Activity on 2023-11-03T00:00:00 - Fix API endpoint
 Activity on 2023-11-10T00:00:00 - Add new feature
 Activity on 2023-11-10T00:00:00 - Refactor core logic
+Activity on 2023-11-10T00:00:00 - Add model training script
