@@ -230,3 +230,4 @@ Activity on 2024-06-21T00:00:00 - Refactor utility functions
 Activity on 2024-07-05T00:00:00 - Enhance UI
 Activity on 2024-07-12T00:00:00 - Enhance UI
 Activity on 2024-07-12T00:00:00 - Fix minor bug
+Activity on 2024-07-16T00:00:00 - Add unit tests
