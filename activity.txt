@@ -377,3 +377,4 @@ Activity on 2025-07-11T00:00:00 - Update requirements.txt
 Activity on 2025-07-17T00:00:00 - Update dependencies
 Activity on 2025-07-17T00:00:00 - Fix minor bug
 Activity on 2025-07-18T00:00:00 - Enhance UI
+Activity on 2025-07-25T00:00:00 - Fix API endpoint
