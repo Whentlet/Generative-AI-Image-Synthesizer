@@ -415,3 +415,4 @@ Activity on 2025-11-17T00:00:00 - Enhance UI
 Activity on 2025-11-17T00:00:00 - Enhance UI
 Activity on 2025-11-20T00:00:00 - Add model training script
 Activity on 2025-11-27T00:00:00 - Update README.md
+Activity on 2025-12-01T00:00:00 - Update README.md
